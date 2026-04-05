@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: url_shortener_maven
+
+  threads:
+    virtual:
+      enabled: true
+
+  datasource:
+    url: jdbc:postgresql://localhost:5433/db
+    username: abc
+    password: abc
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+    show-sql: true
+
+    dialect: org.hibernate.dialect.PostgreSQLDialect
